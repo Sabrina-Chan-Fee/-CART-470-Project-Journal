@@ -16,5 +16,6 @@ The team meet on Friday to do a work sprint. the issue solved involed:
 - Optimization to fix visual lag in the Electron app (test with 22 instances minimum)
 - Issue with parsing the URL in the Electron app
 - Playback delay, waiting for whole score download
+  
 We plan also to decorate the holodeck with fabric and light projections to match the reactive UI of our project, on the 8th December. 
 Eamon and Leah are planning to make their own music to have playing in the final presentation. We will be decorating the Holodesk on the 8th.
