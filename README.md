@@ -1,21 +1,20 @@
-# -CART-470-Project-Journal
-## Project Brief Given
-The concept is building a system for distributed listening with mobile phones. Audience
-members enter a room and scan a QR code. This loads a web app into their phone's
-browser. They place the phone on the floor or a table. Over the following minutes, the
-phones play back a sound piece or design in assigned groups or individually. The
-composers/designers determine the sound sources, their timing, position of the phones,
-and the grouping of phones.
-## Living Learning Contract
- [Living Learning Contract](../Living-Learning-Contract/README.md)
-## Table of Content
-1) [Week 2](../Week-2/README.md)
-2) [Week 3](../Week-3/README.md)
-3) [Week 4](../Week-4/README.md)
-4) [Week 5](../Week-5/README.md)
-5) [Week 6](../Week-6/README.md)
-6) [Week 7](../Week-7/README.md)
-7) [Week 8](../Week-8/README.md)
-8) [Week 9](../Week-9/README.md)
-9) [Week 10](../Week-10/README.md)
-10) [Week 11](../Week-11/README.md)
+# Week 12
+
+We continued to fix some issue in Gabriel's version. Notably, I added a save feature in the electron app that allows the user to save the link, the number of instances and output channel to a list. That way users can go back to their work in progress and the  state when opening the electron app is at a empty default. 
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/0b117145-32ed-4b36-9e81-c9fd762c7f6a" />
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/c6aed481-251b-4425-9818-d4125fc3ea19" />
+
+
+I also fixed a bug in our version of the web application, where the delete button for the "add audio" section wasn't working. 
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/4472952e-5d2b-4d89-99aa-a51211e436b6" />
+
+
+Leah also modified the reactive UI to be more aligned with out new vision. The UI for the phone is now more blurry, the color palette was changed, the spread of the circle is much slower and  dream like, which is what we wanted and more true to Leah's design. 
+
+Here is a before (right) and after (left). The difference is a bit hard to see since its more the animation that changed.
+
+<img width="30%" alt="image" src="https://github.com/user-attachments/assets/492eabbb-b4af-4fa9-87a9-b7554d84779a" />
+
+<img width="30%" alt="image" src="https://github.com/user-attachments/assets/6b7f6b17-0ea6-410f-818d-d9fe344fcda3" />
