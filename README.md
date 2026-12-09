@@ -13,8 +13,13 @@ I also fixed a bug in our version of the web application, where the delete butto
 
 Leah also modified the reactive UI to be more aligned with out new vision. The UI for the phone is now more blurry, the color palette was changed, the spread of the circle is much slower and  dream like, which is what we wanted and more true to Leah's design. 
 
-Here is a before (right) and after (left). The difference is a bit hard to see since its more the animation that changed.
-
-<img width="30%" alt="image" src="https://github.com/user-attachments/assets/492eabbb-b4af-4fa9-87a9-b7554d84779a" />
+Here is a before (Left) and after (Right). The difference is a bit hard to see since its more the animation that changed.
 
 <img width="30%" alt="image" src="https://github.com/user-attachments/assets/6b7f6b17-0ea6-410f-818d-d9fe344fcda3" />
+<img width="30%" alt="image" src="https://github.com/user-attachments/assets/492eabbb-b4af-4fa9-87a9-b7554d84779a" />
+
+
+
+## Last details
+For Wednesday's presentation, we are setting up the holodeck on Tuesday. We decorated the place with light gauze fabric, garlands and added mood lighting to make it more immersive and add a more eerie dreamy ambiance to match with our audio piece. this also let us test out and troubleshoot the speakers that we will be using for the presentation. Eamon also integrated Leah's modification of the reactive Ui to Gabriel's version of the application but only on his branch for Wednesday's demo.
+<img width="30%" alt="image" src="https://github.com/user-attachments/assets/360b685d-ed6e-46d3-9347-4388cc0b23d0" />
